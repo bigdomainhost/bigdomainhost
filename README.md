@@ -1,10 +1,10 @@
 ## Bigdomainhost
 
-We're a small Indian hosting company, founded in 2026. We sell KVM VPS, cPanel hosting, reseller plans and dedicated servers out of two Tier III data centres inside India: Mumbai (BOM-1) and Delhi NCR (DEL-1). Users in the south are served from Mumbai, which sits at 28–40 ms from Bangalore. We don't have regions outside India, so if most of your visitors are abroad we're probably not the right host for you.
+We're a small Indian hosting company, founded in 2026. We sell KVM VPS, cPanel hosting, reseller plans and dedicated servers hosted with a partner in two Tier III data centres inside India: Mumbai (BOM-1) and Delhi NCR (DEL-1). Users in the south are served from Mumbai, which sits at 28–40 ms from Bangalore. We don't have regions outside India, so if most of your visitors are abroad we're probably not the right host for you.
 
 Website: **[bigdomainhost.in](https://bigdomainhost.in/)**
 
-This GitHub is where we put small tools and scripts we write for our own servers and think other people could use. Start with [vps-first-boot](https://github.com/bigdomainhost/vps-first-boot), a script we wrote to harden a fresh Ubuntu or Debian VPS on day one.
+This GitHub is where we put small tools and scripts we write for the servers we manage and think other people could use. Start with [vps-first-boot](https://github.com/bigdomainhost/vps-first-boot), a script we wrote to harden a fresh Ubuntu or Debian VPS on day one.
 
 For quick reference, [linux-server-cheatsheets](https://github.com/bigdomainhost/linux-server-cheatsheets) has one-page cheat sheets for SSH, ports, SFTP, npm, HTTP and Chrome errors, and the first boot of a new VPS.
 
