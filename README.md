@@ -1,12 +1,14 @@
 ## Bigdomainhost
 
-We're a small Indian hosting company, founded in 2026. We sell KVM VPS, cPanel hosting, reseller plans and dedicated servers hosted with a partner in two Tier III data centres inside India: Mumbai (BOM-1) and Delhi NCR (DEL-1). Users in the south are served from Mumbai, which sits at 28–40 ms from Bangalore. We don't have regions outside India, so if most of your visitors are abroad we're probably not the right host for you.
+We're a small Indian hosting company, founded in 2026. We sell KVM VPS, VDS and dedicated servers in two partner Tier III data centres inside India: Mumbai (BOM-1) and Delhi NCR (DEL-1). cPanel and WordPress hosting runs in Mumbai, and WHM reseller hosting runs in Germany. Users in the south are served from Mumbai, typically 28–40 ms from Bangalore. Our VPS and servers are only in India, so if most of your visitors are abroad we're probably not the right host for you.
 
 Website: **[bigdomainhost.in](https://bigdomainhost.in/)**
 
 This GitHub is where we put small tools and scripts we write for the servers we manage and think other people could use. Start with [vps-first-boot](https://github.com/bigdomainhost/vps-first-boot), a script we wrote to harden a fresh Ubuntu or Debian VPS on day one.
 
 For quick reference, [linux-server-cheatsheets](https://github.com/bigdomainhost/linux-server-cheatsheets) has one-page cheat sheets for SSH, ports, SFTP, npm, HTTP and Chrome errors, and the first boot of a new VPS.
+
+Two more that work with any provider: [vcpu-check](https://github.com/bigdomainhost/vcpu-check) shows what CPU your VPS really has and measures steal time, and [india-vps-price-index](https://github.com/bigdomainhost/india-vps-price-index) is a CC BY 4.0 dataset of Indian VPS and server prices, first term against renewal ([readable version](https://bigdomainhost.in/india-vps-server-price-index.html)).
 
 ### What we run
 
@@ -20,7 +22,7 @@ For quick reference, [linux-server-cheatsheets](https://github.com/bigdomainhost
 | Dedicated servers | [dedicated-servers](https://bigdomainhost.in/dedicated-servers.html) |
 | GPU servers | [gpu-server-hosting](https://bigdomainhost.in/gpu-server-hosting.html) |
 
-Also Tally on Cloud, Minecraft servers and fixed-quote web development. Current prices for every plan are on the [pricing page](https://bigdomainhost.in/pricing.html); hosting renews at the rate you signed up on. Orders and the client area are at [cloud.bigdomainhost.com](https://cloud.bigdomainhost.com). Setup guides live in the [docs](https://bigdomainhost.in/docs.html).
+Also [Tally on Cloud](https://bigdomainhost.in/tally-on-cloud.html), [Minecraft servers](https://bigdomainhost.in/minecraft-server-hosting.html) and [development work](https://bigdomainhost.in/development.html) on a written quote. Current prices for every plan are on the [pricing page](https://bigdomainhost.in/pricing.html); hosting renews at the rate you signed up on. Orders and the client area are at [cloud.bigdomainhost.com](https://cloud.bigdomainhost.com). Setup guides live in the [docs](https://bigdomainhost.in/docs.html).
 
 ### Guides we've written
 
@@ -32,7 +34,7 @@ Also Tally on Cloud, Minecraft servers and fixed-quote web development. Current 
 - [What is cPanel, and do you need it?](https://bigdomainhost.in/guide-what-is-cpanel.html) · [What is WHM?](https://bigdomainhost.in/guide-what-is-whm.html)
 - [What a web server does: Apache, Nginx and LiteSpeed](https://bigdomainhost.in/guide-what-is-web-server.html)
 - [How the SSL/TLS handshake works](https://bigdomainhost.in/guide-ssl-tls-handshake.html)
-- [वेब होस्टिंग क्या है? (Hindi)](https://bigdomainhost.in/guide-web-hosting-kya-hai.html)
+- [वेब होस्टिंग क्या है? (Hindi)](https://bigdomainhost.in/guide-web-hosting-kya-hai.html) · [सर्वर क्या है?](https://bigdomainhost.in/guide-server-kya-hai.html) · [प्रोटोकॉल क्या है?](https://bigdomainhost.in/guide-protocol-kya-hai.html) · [प्रॉक्सी सर्वर क्या है?](https://bigdomainhost.in/guide-proxy-server-kya-hai.html) · [ई-कॉमर्स क्या है?](https://bigdomainhost.in/guide-ecommerce-kya-hai.html)
 
 <details>
 <summary><b>Running a Linux VPS</b></summary>
